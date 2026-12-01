@@ -78,7 +78,7 @@ jobs:
 
       - name: Open PR with fixes
         if: github.event_name != 'pull_request'
-        uses: peter-evans/create-pull-request@v8.1.1
+        uses: peter-evans/create-pull-request@v8.1.3
         with:
           add-paths: |
             questions/en/${{ matrix.exam }}/question-*.md
