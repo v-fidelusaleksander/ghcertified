@@ -4,6 +4,6 @@ documentation: "https://github.com/actions/download-artifact?tab=readme-ov-file#
 ---
 
 - [ ] You cannot access `artifacts` that were created in a different workflow run
-- [x] Use the `actions/download-artifact` action with elevated permissions.
+- [x] Use the `actions/download-artifact` action with `run-id` and a `github-token` that has `actions: read` permission.
 - [ ] Use the `actions/upload-artifact` action.
 - [ ] Use the `actions/download-artifact` action and make sure the artifact is not expired
