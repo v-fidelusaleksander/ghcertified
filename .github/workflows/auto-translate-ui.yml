@@ -71,7 +71,7 @@ jobs:
       # do not trigger subsequent workflow runs.
       - name: Generate GitHub App Token
         id: app-token
-        uses: actions/create-github-app-token@v3.3.0
+        uses: actions/create-github-app-token@v3.4.0
         with:
           client-id: ${{ secrets.AUTO_TRANSLATE_APP_CLIENT_ID }}
           private-key: ${{ secrets.AUTO_TRANSLATE_APP_PRIVATE_KEY }}
