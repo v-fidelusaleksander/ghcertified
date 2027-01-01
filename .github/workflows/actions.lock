@@ -5,36 +5,36 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/auto-translate-ui.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/create-github-app-token@v3.3.0'
+        - 'actions/create-github-app-token@v3.4.0'
         - 'endbug/add-and-commit@v11.1.1'
         - 'skills/action-text-variables@v4.0.1'
         - 'v-fidelusaleksander/prompt-action@v2.0.0'
     '.github/workflows/auto-translate.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/create-github-app-token@v3.3.0'
+        - 'actions/create-github-app-token@v3.4.0'
         - 'tj-actions/changed-files@v47.0.6'
     '.github/workflows/copilot-setup-steps.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
+        - 'actions/setup-node@v7.2.0'
     '.github/workflows/label-pr.yml':
         - 'actions/labeler@v7.0.0'
     '.github/workflows/link-checker.yml':
         - 'actions/checkout@v7.0.1'
         - 'lycheeverse/lychee-action@v2.9.0'
-        - 'peter-evans/create-pull-request@v8.1.3'
+        - 'peter-evans/create-pull-request@v8.1.4'
     '.github/workflows/manual-bulk-translate.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/pr-checks.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
+        - 'actions/setup-node@v7.2.0'
         - 'actions/setup-python@v7.1.0'
         - 'actions/upload-artifact@v7.0.2'
         - 'pre-commit/action@v3.0.1'
-        - 'streetsidesoftware/cspell-action@v9.2.0'
+        - 'streetsidesoftware/cspell-action@v10.0.0'
         - 'tj-actions/changed-files@v47.0.6'
     '.github/workflows/preview-build.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-node@v7.1.0'
+        - 'actions/setup-node@v7.2.0'
         - 'actions/upload-artifact@v7.0.2'
     '.github/workflows/preview-deploy.yml':
         - 'actions/download-artifact@v8.0.2'
@@ -55,9 +55,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/create-github-app-token@v3.3.0':
-        ref: 'v3.3.0'
-        commit: 'sha1-64ab729a6294000f5aa4a4bc0b73d1f32bc45510'
+    'actions/create-github-app-token@v3.4.0':
+        ref: 'v3.4.0'
+        commit: 'sha1-f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
         owner_id: 44036562
         repo_id: 642580244
     'actions/download-artifact@v8.0.2':
@@ -70,9 +70,9 @@ dependencies:
         commit: 'sha1-bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13'
         owner_id: 44036562
         repo_id: 177139928
-    'actions/setup-node@v7.1.0':
-        ref: 'v7.1.0'
-        commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
+    'actions/setup-node@v7.2.0':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'actions/setup-python@v7.1.0':
@@ -100,9 +100,9 @@ dependencies:
         commit: 'sha1-e7477775783ea5526144ba13e8db5eec57747ce8'
         owner_id: 74027027
         repo_id: 320929718
-    'peter-evans/create-pull-request@v8.1.3':
-        ref: 'v8.1.3'
-        commit: 'sha1-3ffccacd46053766916f087ce41d627c0b8cf2d1'
+    'peter-evans/create-pull-request@v8.1.4':
+        ref: 'v8.1.4'
+        commit: 'sha1-197560e40247a4a511e4a792e6dbcfbcabd37b03'
         owner_id: 18365890
         repo_id: 197176365
     'pre-commit/action@v3.0.1':
@@ -117,9 +117,9 @@ dependencies:
         commit: 'sha1-d277ce34621ab00a53db0517d18304a7032453c5'
         owner_id: 103777734
         repo_id: 906308142
-    'streetsidesoftware/cspell-action@v9.2.0':
-        ref: 'v9.2.0'
-        commit: 'sha1-ce1816e4ce36532956ac6e983737392774b6e169'
+    'streetsidesoftware/cspell-action@v10.0.0':
+        ref: 'v10.0.0'
+        commit: 'sha1-8b9cb07fd664a567beafb195df6be8dd0e0aa510'
         owner_id: 50543896
         repo_id: 243818802
     'tj-actions/changed-files@v47.0.6':
